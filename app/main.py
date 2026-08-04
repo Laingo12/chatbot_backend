@@ -1,7 +1,7 @@
 """
 Point d'entrée de l'application.
 Lancer en local :
-    uvicorn app.main:app --reload
+    uvicorn app.main:app --reload --port 
 """
 import logging
 from contextlib import asynccontextmanager
